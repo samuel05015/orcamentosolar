@@ -5,7 +5,10 @@
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "build:web": "expo export -p web",
+    "predeploy": "npm run build:web",
+    "deploy": "netlify deploy --prod --dir=dist"
   },
   "dependencies": {
     "expo": "~52.0.39",

@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "orcamentos",
-    "slug": "snack-189eab3c-545f-4e32-874f-0c3fafddc71e",
+    "name": "Orçamentos Solar",
+    "slug": "orcamentos-solar",
+    "owner": "samuelhenrique",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",

@@ -1,8 +1,9 @@
 import React, { useState, useRef, useEffect } from "react";
-import { View, Text, TextInput, ScrollView, Image, TouchableOpacity, StyleSheet, Alert, Dimensions, Animated } from "react-native";
+import { View, Text, TextInput, ScrollView, Image, TouchableOpacity, StyleSheet, Alert, Dimensions, Animated, Platform } from "react-native";
 import { Ionicons } from '@expo/vector-icons';
 
 const { width } = Dimensions.get('window');
+const isWeb = Platform.OS === 'web';
 
 // Componente de erro para capturar problemas de renderização
 class ErrorFallback extends React.Component {

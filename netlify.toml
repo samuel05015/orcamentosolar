@@ -1,0 +1,16 @@
+# Configurações do Netlify para aplicativo Expo Web
+[build]
+  publish = "dist"
+  command = "npm run build:web"
+
+# Configurações de roteamento para aplicativos SPA
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Cabeçalhos para otimizar o carregamento
+[[headers]]
+  for = "/*"
+    [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
